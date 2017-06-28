@@ -8,7 +8,7 @@ The following information details the artifacts that comprise the testing enviro
 *SE Linux, kernel 3.10.0-327.e17.x86_64 GNU/LINUX, arch: x86_64
 
 ## Virtual Machine
-*VirtualBox-5.1.x86_64
+*KVM Virtualization
 
 
 ## IDE
