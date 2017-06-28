@@ -1,15 +1,15 @@
 The following information details the artifacts that comprise the testing environment by which this test harness was developed.
 
 # Test Environment
-## Cluster
-Kubernetes
+## Cluster <br>
+* Kubernetes
 
 ## IDE
-Eclise
+* Eclise
 
 ## Libraries
-Arquillian
-JBoss
-fabric8
-jdk 1.8
+* Arquillian
+* JBoss
+* fabric8
+* jdk 1.8
 
