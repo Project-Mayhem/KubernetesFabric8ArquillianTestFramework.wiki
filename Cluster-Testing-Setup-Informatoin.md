@@ -8,8 +8,7 @@ The following information details the artifacts that comprise the testing enviro
      $ sudo curl -LO https://storage.googleapis.com/kubernetes-release/release/$(curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt)/bin/darwin/amd64/kubectl
 
 ## Host OS
-* Baremetal SE Linux, kernel 3.10.0-327.e17.x86_64 GNU/LINUX, arch: x86_64
-
+* Baremetal [SE Linux, kernel 3.10.0-327.e17.x86_64 GNU/LINUX, arch: x86_64](https://www.nsa.gov/what-we-do/research/selinux/download/)
 ## Virtual Machine
 * [VirtualBox 5.1.22](https://www.virtualbox.org/wiki/Downloads)
 
