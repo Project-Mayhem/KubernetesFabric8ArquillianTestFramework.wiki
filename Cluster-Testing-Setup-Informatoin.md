@@ -72,4 +72,12 @@ Perform the setup in this order:
       #Now you can run the docker from the command line and it will communicate with the minikube docker deamon:<br>
       $ docker ps <br>
 
+     NOTE: On Centos 7, docker may report the following error:<br>
+       _ Could not read CA certificate "/etc/docker/ca.pem": open /etc/docker/ca.pem: no such file or directory_<br>
+       The fix is to update /etc/sysconfig/docker to ensure that minikube’s environment changes are respected:<br>
+             $ vim DOCKER_CERT_PATH=/etc/docker<br>
+               > if [ -z "${DOCKER_CERT_PATH}" ]; then<br>
+               >   DOCKER_CERT_PATH=/etc/docker<br>
+               > fi<br>
+
 1. Install Eclipse
