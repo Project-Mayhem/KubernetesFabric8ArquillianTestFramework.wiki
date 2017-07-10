@@ -38,7 +38,7 @@ Perform the setup in this order:
        _> Setting up kubeconfig..._
        _> Kubectl is now configured to use the cluster_
 
-1.Verify that minikube is running: <br>
+1. Verify that minikube is running: <br>
      $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080<br>
       _> deployment "hello-minikube" created<br>_
 
