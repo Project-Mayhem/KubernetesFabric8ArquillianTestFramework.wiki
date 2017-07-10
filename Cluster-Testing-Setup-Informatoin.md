@@ -2,7 +2,7 @@ The following information details the artifacts that comprise the testing enviro
 
 # Test Environment
 ## Docker Cluster Management <br>
-* [Kubernetes Minikube](https://kubernetes.io/docs/tasks/tools/install-minikube/)
+* [Kubernetes Minikube 0.20.0](https://kubernetes.io/docs/tasks/tools/install-minikube/)
    - kubectl Interface to Kubernetes:\
      sudo curl -LO https://storage.googleapis.com/kubernetes-release/release/$(curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt)/bin/darwin/amd64/kubectl
 
