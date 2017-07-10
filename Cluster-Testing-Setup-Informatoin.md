@@ -22,7 +22,7 @@ The following information details the artifacts that comprise the testing enviro
 * fabric8
 * jdk 1.8
 
-#Instructions for SetUp
+# Instructions for SetUp
 Perform the setup in this order:
 1. Install VirtualBox
 1. Install Kubernetes MiniKube
