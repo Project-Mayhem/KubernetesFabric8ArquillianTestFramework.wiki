@@ -27,16 +27,16 @@ Perform the setup in this order:
 1. Install VirtualBox<br>
 1. Install Kubernetes MiniKube<br>
      $ minikube start<br>
-       _> Starting local Kubernetes v1.6.4 cluster..._
-       _> Starting VM..._
-       _> Downloading Minikube ISO_
-       _>  90.95 MB / 90.95 MB [==============================================] 100.00% 0s_
-       _> Moving files into cluster..._
-       _> Setting up certs..._
-       _> Starting cluster components..._
-       _> Connecting to cluster..._
-       _> Setting up kubeconfig..._
-       _> Kubectl is now configured to use the cluster_
+       _> Starting local Kubernetes v1.6.4 cluster...<br>_
+       _> Starting VM..._<br>
+       _> Downloading Minikube ISO_<br>
+       _>  90.95 MB / 90.95 MB [==============================================] 100.00% 0s_<br>
+       _> Moving files into cluster..._<br>
+       _> Setting up certs..._<br>
+       _> Starting cluster components..._<br>
+       _> Connecting to cluster..._<br>
+       _> Setting up kubeconfig..._<br>
+       _> Kubectl is now configured to use the cluster_<br>
 
 1. Verify that minikube is running:<br>
      $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080<br>
@@ -72,12 +72,12 @@ Perform the setup in this order:
       #Now you can run the docker from the command line and it will communicate with the minikube docker deamon:<br>
       $ docker ps <br>
 
-     NOTE: On Centos 7, docker may report the following error:<br>
-       _ Could not read CA certificate "/etc/docker/ca.pem": open /etc/docker/ca.pem: no such file or directory_<br>
-       The fix is to update /etc/sysconfig/docker to ensure that minikube’s environment changes are respected:<br>
-             $ vim DOCKER_CERT_PATH=/etc/docker<br>
-               > if [ -z "${DOCKER_CERT_PATH}" ]; then<br>
-               >   DOCKER_CERT_PATH=/etc/docker<br>
-               > fi<br>
+     ### ### **NOTE:** On Centos 7, docker may report the following error:<br>
+### ###        __ Could not read CA certificate "/etc/docker/ca.pem": open /etc/docker/ca.pem: no such file or directory_<br>_
+### ###        The fix is to update /etc/sysconfig/docker to ensure that minikube’s environment changes are respected:<br>
+### ###              $ vim DOCKER_CERT_PATH=/etc/docker<br>
+### ###                > if [ -z "${DOCKER_CERT_PATH}" ]; then<br>
+### ###                >   DOCKER_CERT_PATH=/etc/docker<br>
+### ###                > fi<br>
 
 1. Install Eclipse
