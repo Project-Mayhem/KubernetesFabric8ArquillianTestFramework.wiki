@@ -28,7 +28,17 @@ Perform the setup in this order:
 1. Install Kubernetes MiniKube<br>
    Verify that minikube is running: <br>
 
-     $ start minikube<br>
+     $ minikube start<br>
+_       > Starting local Kubernetes v1.6.4 cluster..._
+       _> Starting VM..._
+       _> Downloading Minikube ISO_
+       _>  90.95 MB / 90.95 MB [==============================================] 100.00% 0s_
+       _> Moving files into cluster..._
+       _> Setting up certs..._
+       _> Starting cluster components..._
+       _> Connecting to cluster..._
+       _> Setting up kubeconfig..._
+       _> Kubectl is now configured to use the cluster_
 
      $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080<br>
       _ > deployment "hello-minikube" created<br>_
