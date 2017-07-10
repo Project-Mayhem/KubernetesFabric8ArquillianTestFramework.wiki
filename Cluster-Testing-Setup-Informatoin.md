@@ -1,6 +1,7 @@
 The following information details the artifacts that comprise the testing environment by which this test harness was developed.
+---
 
-# Test Environment
+# Test Harness Development Environment
 ## Docker Cluster Management <br>
 * [Kubernetes Minikube 0.20.0](https://kubernetes.io/docs/tasks/tools/install-minikube/)
    - kubectl Interface to Kubernetes:\
@@ -21,3 +22,8 @@ The following information details the artifacts that comprise the testing enviro
 * fabric8
 * jdk 1.8
 
+#Instructions for SetUp
+Perform the setup in this order:
+1. Install VirtualBox
+1. Install Kubernetes MiniKube
+1. Install Eclipse
