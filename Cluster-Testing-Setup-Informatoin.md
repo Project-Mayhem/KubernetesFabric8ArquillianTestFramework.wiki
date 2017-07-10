@@ -59,4 +59,8 @@ Perform the setup in this order:
 
       #To be able to use and call the minikube VM docker daemon from the command line, use the [docker-env](https://docs.docker.com/machine/reference/env/) command in your shell:<br>
       $ eval $(minikube docker-env)<br>
+ 
+      #Now you can run the docker from the command line and it will communicate with the minikube docker deamon:<br>
+      $ docker ps <br>
+
 1. Install Eclipse
