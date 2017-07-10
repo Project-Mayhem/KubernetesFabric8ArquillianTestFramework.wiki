@@ -26,10 +26,8 @@ The following information details the artifacts that comprise the testing enviro
 Perform the setup in this order:
 1. Install VirtualBox
 1. Install Kubernetes MiniKube<br>
-   Verify that minikube is running: <br>
-
      $ minikube start<br>
-_       > Starting local Kubernetes v1.6.4 cluster..._
+       _> Starting local Kubernetes v1.6.4 cluster..._
        _> Starting VM..._
        _> Downloading Minikube ISO_
        _>  90.95 MB / 90.95 MB [==============================================] 100.00% 0s_
@@ -40,18 +38,19 @@ _       > Starting local Kubernetes v1.6.4 cluster..._
        _> Setting up kubeconfig..._
        _> Kubectl is now configured to use the cluster_
 
+1.Verify that minikube is running: <br>
      $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080<br>
-      _ > deployment "hello-minikube" created<br>_
+      _> deployment "hello-minikube" created<br>_
 
      $ kubectl expose deployment hello-minikube --type=NodePort<br>
        _> service "hello-minikube" exposed<br>_
 
      $ kubectl get pod #To Ensure that the container has been created and is running<br>
-      _ > NAME                              READY     STATUS    RESTARTS   AGE<br>_
+       _> NAME                              READY     STATUS    RESTARTS   AGE<br>_
        _> hello-minikube-3383150820-vctvh   1/1       Running   0          13s<br>_
 
      $ curl $(minikube service hello-minikube --url)<br>
-      _ > CLIENT VALUES:<br>_
+       _> CLIENT VALUES:<br>_
        _> client_address=172.17.0.1<br>_
        _> command=GET<br>_
        _> real path=/<br>_
