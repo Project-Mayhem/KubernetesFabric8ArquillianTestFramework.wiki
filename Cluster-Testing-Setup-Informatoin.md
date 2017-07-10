@@ -24,7 +24,7 @@ The following information details the artifacts that comprise the testing enviro
 
 # INSTRUCTIONS FOR SETUP
 Perform the setup in this order:
-1. Install VirtualBox
+1. Install VirtualBox<br>
 1. Install Kubernetes MiniKube<br>
      $ minikube start<br>
        _> Starting local Kubernetes v1.6.4 cluster..._
@@ -38,7 +38,7 @@ Perform the setup in this order:
        _> Setting up kubeconfig..._
        _> Kubectl is now configured to use the cluster_
 
-1. Verify that minikube is running: <br>
+1. Verify that minikube is running:<br>
      $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080<br>
       _> deployment "hello-minikube" created<br>_
 
