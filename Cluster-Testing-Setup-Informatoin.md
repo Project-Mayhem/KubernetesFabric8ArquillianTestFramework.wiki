@@ -31,29 +31,29 @@ Perform the setup in this order:
      $ start minikube<br>
 
      $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080<br>
-       > deployment "hello-minikube" created<br>
+      _ > deployment "hello-minikube" created<br>_
 
      $ kubectl expose deployment hello-minikube --type=NodePort<br>
-       > service "hello-minikube" exposed<br>
+       _> service "hello-minikube" exposed<br>_
 
      $ kubectl get pod #To Ensure that the container has been created and is running<br>
-       > NAME                              READY     STATUS    RESTARTS   AGE<br>
-       > hello-minikube-3383150820-vctvh   1/1       Running   0          13s<br>
+      _ > NAME                              READY     STATUS    RESTARTS   AGE<br>_
+       _> hello-minikube-3383150820-vctvh   1/1       Running   0          13s<br>_
 
      $ curl $(minikube service hello-minikube --url)<br>
-       > CLIENT VALUES:<br>
-       > client_address=172.17.0.1<br>
-       > command=GET<br>
-       > real path=/<br>
-       > query=nil<br>
-       > request_version=1.1<br>
-       > request_uri=http://192.168.99.100:8080/<br>
-       > SERVER VALUES:<br>
-       > server_version=nginx: 1.10.0 - lua: 10001<br>
-       > HEADERS RECEIVED:<br>
-       > accept=*/*<br>
-       > host=192.168.99.100:31398<br>
-       > user-agent=curl/7.29.0<br>
-       > BODY:<br>
-       > -no body in request-<br>
+      _ > CLIENT VALUES:<br>_
+       _> client_address=172.17.0.1<br>_
+       _> command=GET<br>_
+       _> real path=/<br>_
+       _> query=nil<br>_
+       _> request_version=1.1<br>_
+       _> request_uri=http://192.168.99.100:8080/<br>_
+       _> SERVER VALUES:<br>_
+       _> server_version=nginx: 1.10.0 - lua: 10001<br>_
+       _> HEADERS RECEIVED:<br>_
+       _> accept=*/*<br>_
+       _> host=192.168.99.100:31398<br>_
+       _> user-agent=curl/7.29.0<br>_
+       _> BODY:<br>_
+       _> -no body in request-<br>_
 1. Install Eclipse
