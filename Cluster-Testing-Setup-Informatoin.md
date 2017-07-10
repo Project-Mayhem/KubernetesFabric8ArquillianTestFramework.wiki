@@ -27,7 +27,9 @@ Perform the setup in this order:
 1. Install VirtualBox
 1. Install Kubernetes MiniKube<br>
    Verify that minikube is running: <br>
-     $ start minikube
+
+     $ start minikube<br>
+
      $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080<br>
        > deployment "hello-minikube" created<br>
 
