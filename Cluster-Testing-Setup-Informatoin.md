@@ -30,26 +30,26 @@ Perform the setup in this order:
 11. Verify that minikube is running <br>
      $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080<br>
        > deployment "hello-minikube" created<br>
-     $ kubectl expose deployment hello-minikube --type=NodePort
-       > service "hello-minikube" exposed
-     $ kubectl get pod #To Ensure that the container has been created and is running
-       > NAME                              READY     STATUS    RESTARTS   AGE
-       > hello-minikube-3383150820-vctvh   1/1       Running   0          13s
+     $ kubectl expose deployment hello-minikube --type=NodePort<br>
+       > service "hello-minikube" exposed<br>
+     $ kubectl get pod #To Ensure that the container has been created and is running<br>
+       > NAME                              READY     STATUS    RESTARTS   AGE<br>
+       > hello-minikube-3383150820-vctvh   1/1       Running   0          13s<br>
 
-     $ curl $(minikube service hello-minikube --url)
-       > CLIENT VALUES:
-       > client_address=172.17.0.1
-       > command=GET
-       > real path=/
-       > query=nil
-       > request_version=1.1
-       > request_uri=http://192.168.99.100:8080/
-       > SERVER VALUES:
-       > server_version=nginx: 1.10.0 - lua: 10001
-       > HEADERS RECEIVED:
-       > accept=*/*
-       > host=192.168.99.100:31398
-       > user-agent=curl/7.29.0
-       > BODY:
-       > -no body in request-
+     $ curl $(minikube service hello-minikube --url)<br>
+       > CLIENT VALUES:<br>
+       > client_address=172.17.0.1<br>
+       > command=GET<br>
+       > real path=/<br>
+       > query=nil<br>
+       > request_version=1.1<br>
+       > request_uri=http://192.168.99.100:8080/<br>
+       > SERVER VALUES:<br>
+       > server_version=nginx: 1.10.0 - lua: 10001<br>
+       > HEADERS RECEIVED:<br>
+       > accept=*/*<br>
+       > host=192.168.99.100:31398<br>
+       > user-agent=curl/7.29.0<br>
+       > BODY:<br>
+       > -no body in request-<br>
 1. Install Eclipse
