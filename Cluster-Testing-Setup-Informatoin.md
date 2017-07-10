@@ -5,7 +5,7 @@ The following information details the artifacts that comprise the testing enviro
 * [Kubernetes Minikube](https://kubernetes.io/docs/tasks/tools/install-minikube/)
 
 ## Host OS
-*SE Linux, kernel 3.10.0-327.e17.x86_64 GNU/LINUX, arch: x86_64
+* Baremetal SE Linux, kernel 3.10.0-327.e17.x86_64 GNU/LINUX, arch: x86_64
 
 ## Virtual Machine
 * [VirtualBox 5.1.22](https://www.virtualbox.org/wiki/Downloads)
