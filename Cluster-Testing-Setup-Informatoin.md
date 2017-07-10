@@ -26,4 +26,30 @@ The following information details the artifacts that comprise the testing enviro
 Perform the setup in this order:
 1. Install VirtualBox
 1. Install Kubernetes MiniKube
+11. 'start minikube'
+11. Verify that minikube is running
+     $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080
+       > deployment "hello-minikube" created
+     $ kubectl expose deployment hello-minikube --type=NodePort
+       > service "hello-minikube" exposed
+     $ kubectl get pod #To Ensure that the container has been created and is running
+       > NAME                              READY     STATUS    RESTARTS   AGE
+       > hello-minikube-3383150820-vctvh   1/1       Running   0          13s
+
+     $ curl $(minikube service hello-minikube --url)
+       > CLIENT VALUES:
+       > client_address=172.17.0.1
+       > command=GET
+       > real path=/
+       > query=nil
+       > request_version=1.1
+       > request_uri=http://192.168.99.100:8080/
+       > SERVER VALUES:
+       > server_version=nginx: 1.10.0 - lua: 10001
+       > HEADERS RECEIVED:
+       > accept=*/*
+       > host=192.168.99.100:31398
+       > user-agent=curl/7.29.0
+       > BODY:
+       > -no body in request-
 1. Install Eclipse
