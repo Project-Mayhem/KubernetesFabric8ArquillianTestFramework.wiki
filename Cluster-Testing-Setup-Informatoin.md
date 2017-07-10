@@ -55,5 +55,8 @@ Perform the setup in this order:
        _> host=192.168.99.100:31398<br>_
        _> user-agent=curl/7.29.0<br>_
        _> BODY:<br>_
-       _> -no body in request-<br>_
+       _> -no body in request-<br>_ 
+
+      #To be able to use and call the minikube VM docker daemon from the command line, use the [docker-env](https://docs.docker.com/machine/reference/env/) command in your shell:<br>
+      $ eval $(minikube docker-env)<br>
 1. Install Eclipse
