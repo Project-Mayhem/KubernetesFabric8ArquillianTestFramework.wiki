@@ -28,10 +28,13 @@ Perform the setup in this order:
 1. Install Kubernetes MiniKube
 11. 'start minikube'
 11. Verify that minikube is running <br>
+
      $ kubectl run hello-minikube --image=gcr.io/google_containers/echoserver:1.4 --port=8080<br>
        > deployment "hello-minikube" created<br>
+
      $ kubectl expose deployment hello-minikube --type=NodePort<br>
        > service "hello-minikube" exposed<br>
+
      $ kubectl get pod #To Ensure that the container has been created and is running<br>
        > NAME                              READY     STATUS    RESTARTS   AGE<br>
        > hello-minikube-3383150820-vctvh   1/1       Running   0          13s<br>
