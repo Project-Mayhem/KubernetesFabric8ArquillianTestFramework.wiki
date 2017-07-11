@@ -25,3 +25,8 @@ If so, you may get exceptions and output of the form:<br>
 _Waiting for: SomeException....<br>_
 _Waiting for: SomeException....<br>_
 
+## Assertion Libraries 
+Different assertion libraries are used, based on the test case:<br>
+* kubernetes-assertions provides a set of assertj assertions of the form assertThat(kubernetesResource) for working with the kubernetes-api
+* jolokia-assertions makes it easy to perform assertions on remote JVMs via JMX using Jolokia over HTTP/JSON
+* kubernetes-jolokia makes it easy to work with the Jolokia Client API and Java containers running in Pods inside Kubernetes which expose the Jolokia port
