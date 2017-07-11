@@ -80,7 +80,7 @@ Perform the setup in this order:
                 > fi<br>
 <hr>
 
-1.  Verify that Docker is up and listening<br>
+1. Verify that Docker is up and listening<br>
      $ docker -H tcp://127.0.0.1:2375 version<br>
          _Client:_<br>
          _Version:         1.12.5_<br>
