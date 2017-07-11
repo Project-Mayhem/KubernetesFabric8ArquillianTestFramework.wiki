@@ -9,7 +9,7 @@ In order to distinguish which pods, services and replication controllers have be
 
 The Session is also made available to the test cases as an arquillian resource (see below).(Ref. Resource: [Fabric8 Test Guide](https://fabric8.io/guide/testing.html))
 
-##Analyzing Failed Test
+## Analyzing Failed Test
 If a test fails you may want to look inside the Kubernetes namespace took at the failed pods. By default the namespace gets garbage collected immediately.<br>
 
 To delay this you can use these environment variables:<br>
