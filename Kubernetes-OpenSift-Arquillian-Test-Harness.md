@@ -7,4 +7,4 @@ The kubernetes configuration is applied once per test suite. This means that the
 
 In order to distinguish which pods, services and replication controllers have been created as part of the testing session, anything that is created using the arquillian extension, will be created inside a unique namespace per session. This namespace is also going to be used to cleanup everything after the end of the suite or upon termination of the process.
 
-The Session is also made available to the test cases as an arquillian resource (see below).
+The Session is also made available to the test cases as an arquillian resource (see below).(Ref. Resource: [Fabric8 Test Guide](https://fabric8.io/guide/testing.html))
