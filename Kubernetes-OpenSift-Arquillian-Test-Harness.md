@@ -15,4 +15,4 @@ If a test fails you may want to look inside the Kubernetes namespace took at the
 To delay this you can use these environment variables:<br>
 
 FABRIC8_NAMESPACE_CONFIRM_DESTROY set this to 'true' to force the user to type 'Q' in the command line terminal to terminate the namespace<br>
-FABRIC8_NAMESPACE_DESTROY_TIMEOUT set this to the number of seconds to keep the namespace around for before destroying it.[Fabric8 Test Guide](https://fabric8.io/guide/testing.html))<br>
+FABRIC8_NAMESPACE_DESTROY_TIMEOUT set this to the number of seconds to keep the namespace around for before destroying it.(Ref. Resource: [Fabric8 Test Guide](https://fabric8.io/guide/testing.html))<br>
