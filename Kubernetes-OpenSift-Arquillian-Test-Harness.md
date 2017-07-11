@@ -27,6 +27,6 @@ _Waiting for: SomeException....<br>_
 
 ## Assertion Libraries 
 Different assertion libraries are used, based on the test case:<br>
-* [kubernetes-assertions](https://github.com/fabric8io/fabric8/tree/master/components/kubernetes-assertions) provides a set of assertj assertions of the form assertThat(kubernetesResource) for working with the kubernetes-api
+* [kubernetes-assertions](https://github.com/fabric8io/fabric8/tree/master/components/kubernetes-assertions) provides a set of [assertj assertions](http://ww1.assertj.org/) of the form assertThat(kubernetesResource) for working with the kubernetes-api
 * [jolokia-assertions](https://github.com/fabric8io/fabric8/tree/master/components/jolokia-assertions) makes it easy to perform assertions on remote JVMs via JMX using Jolokia over HTTP/JSON
 * [kubernetes-jolokia](https://github.com/fabric8io/fabric8/tree/master/components/kubernetes-jolokia) makes it easy to work with the Jolokia Client API and Java containers running in Pods inside Kubernetes which expose the Jolokia port
