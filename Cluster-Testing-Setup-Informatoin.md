@@ -79,4 +79,17 @@ Perform the setup in this order:
                 >   DOCKER_CERT_PATH=/etc/docker<br>
                 > fi<br>
 <hr>
+
+1.  Verify that Docker is up and listening<br>
+     $ docker -H tcp://127.0.0.1:2375 version<br>
+         _Client:_<br>
+         _Version:         1.12.5_<br>
+         _API version:     1.23_<br>
+         _Package version: docker-common-1.12.5-14.el7.centos.x86_64_<br>
+         _Go version:      go1.7.4_<br>
+         _Git commit:      047e51b/1.12.5_<br>
+         _Built:           Mon Jan 23 15:35:13 2017_<br>
+         _OS/Arch:         linux/amd64_<br>         
+         _Cannot connect to the Docker daemon. Is the docker daemon running on this host?_<br>
+
 1. Install Eclipse
