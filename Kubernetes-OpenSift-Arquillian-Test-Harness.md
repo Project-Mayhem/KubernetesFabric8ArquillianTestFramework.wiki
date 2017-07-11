@@ -16,3 +16,12 @@ To delay this you can use these environment variables:<br>
 
 FABRIC8_NAMESPACE_CONFIRM_DESTROY set this to 'true' to force the user to type 'Q' in the command line terminal to terminate the namespace<br>
 FABRIC8_NAMESPACE_DESTROY_TIMEOUT set this to the number of seconds to keep the namespace around for before destroying it.(Ref. Resource: [Fabric8 Test Guide](https://fabric8.io/guide/testing.html))<br>
+
+## Running Multiple Test at the Same Time
+Different integration tests can be running at the same time on the same kubernetes environment.<br>
+
+If so, you may get exceptions and output of the form:<br>
+
+_Waiting for: SomeException....<br>_
+_Waiting for: SomeException....<br>_
+
