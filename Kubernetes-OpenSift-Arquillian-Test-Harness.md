@@ -9,10 +9,10 @@ In order to distinguish which pods, services and replication controllers have be
 
 The Session is also made available to the test cases as an arquillian resource (see below).(Ref. Resource: [Fabric8 Test Guide](https://fabric8.io/guide/testing.html))
 
-Analyzing Failed Tes# t
-If a test fails you may want to look inside the Kubernetes namespace took at the failed pods. By default the namespace gets garbage collected immediately.
+##Analyzing Failed Test
+If a test fails you may want to look inside the Kubernetes namespace took at the failed pods. By default the namespace gets garbage collected immediately.<br>
 
-To delay this you can use these environment variables:
+To delay this you can use these environment variables:<br>
 
-FABRIC8_NAMESPACE_CONFIRM_DESTROY set this to 'true' to force the user to type 'Q' in the command line terminal to terminate the namespace
-FABRIC8_NAMESPACE_DESTROY_TIMEOUT set this to the number of seconds to keep the namespace around for before destroying it.[Fabric8 Test Guide](https://fabric8.io/guide/testing.html))
+FABRIC8_NAMESPACE_CONFIRM_DESTROY set this to 'true' to force the user to type 'Q' in the command line terminal to terminate the namespace<br>
+FABRIC8_NAMESPACE_DESTROY_TIMEOUT set this to the number of seconds to keep the namespace around for before destroying it.[Fabric8 Test Guide](https://fabric8.io/guide/testing.html))<br>
